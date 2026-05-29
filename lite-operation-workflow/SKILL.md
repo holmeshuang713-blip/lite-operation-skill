@@ -135,6 +135,7 @@ Choose the object type first:
 | combo | API | Combos are created through product APIs with `kind: "combo"` |
 | table | Admin UI | Default path is the tables page unless the user explicitly asks for API-oriented handling |
 | table-shortcode | API | Use after table creation to bind current store table URLs to PalmNFC short codes |
+| buffet / menu timing | API | Buffet rules, 计时 (`countsTowardRound`), menu item limits on `/admin/menus` |
 
 Then call the matching workflow-specific skill:
 - `lite-product-batch-management`
@@ -142,6 +143,7 @@ Then call the matching workflow-specific skill:
 - `lite-table-creation`
 - `lite-table-qrcode-export`
 - `lite-shorcode-creation`
+- `lite-operation-buffet`
 
 ## Shared Required Parameters
 

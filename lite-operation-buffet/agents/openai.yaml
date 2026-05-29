@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lite Operation Buffet"
+  short_description: "配置 Lite 自助餐菜单规则、计时与批量勾选 countsTowardRound"
+  default_prompt: "Use $lite-operation-buffet to configure buffet rules and per-item timing (计时) on a Lite store menu via API, then verify countsTowardRound and buffet-rule values."
