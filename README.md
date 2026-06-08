@@ -27,6 +27,8 @@
   负责在桌台创建完成后，读取当前门店桌台 URL，生成 PalmNFC short code，重组 `Short Code,URL` CSV，并导入绑定关系。
 - `lite-operation-buffet`
   负责自助餐菜单：轮次规则（buffet-rule）、菜单行计时（`countsTowardRound`）、限量，以及按分类批量勾选/排除计时。
+- `lite-icequan-match`
+  负责 2d奶茶机后台配方/规格与 Lite `icequan`（冰全奶茶机）插件的单向映射：拉取目录、生成映射方案、验证后可选写回 `product-mappings` / `modifier-mappings`。
 
 ## Agent 使用方式
 
@@ -65,6 +67,8 @@
   使用 `lite-shorcode-creation`
 - 自助餐 / 菜单计时 / buffet-rule 任务：
   使用 `lite-operation-buffet`
+- 2d奶茶机 / icequan 配方与规格映射任务：
+  使用 `lite-icequan-match`
 
 ### 桌台两阶段流程
 

@@ -136,6 +136,7 @@ Choose the object type first:
 | table | Admin UI | Default path is the tables page unless the user explicitly asks for API-oriented handling |
 | table-shortcode | API | Use after table creation to bind current store table URLs to PalmNFC short codes |
 | buffet / menu timing | API | Buffet rules, 计时 (`countsTowardRound`), menu item limits on `/admin/menus` |
+| icequan / 2d machine mapping | API | Map 2d奶茶机后台 recipes and spec items to Lite `icequan` plugin mappings |
 
 Then call the matching workflow-specific skill:
 - `lite-product-batch-management`
@@ -144,6 +145,7 @@ Then call the matching workflow-specific skill:
 - `lite-table-qrcode-export`
 - `lite-shorcode-creation`
 - `lite-operation-buffet`
+- `lite-icequan-match`
 
 ## Shared Required Parameters
 

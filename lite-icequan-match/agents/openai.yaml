@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lite Icequan Match"
+  short_description: "2d奶茶机后台配方与规格映射到 Lite icequan 插件"
+  default_prompt: "Use $lite-icequan-match to pull 2d machine and Lite catalogs, build the icequan mapping plan from the product mapping CSV, verify matched rows, and only PUT mappings when the user explicitly confirms write-back."
