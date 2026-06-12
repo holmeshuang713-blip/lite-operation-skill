@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lite Monthly Revenue Report"
+  short_description: "Export customer-facing monthly revenue PDFs from Lite store sales data, with tax details, daily totals, payment splits, and verification."
+  default_prompt: "Use $lite-monthly-revenue-report to export a customer-facing monthly revenue PDF for a Lite store, reconciling sales/payment/order data and verifying the final report."
